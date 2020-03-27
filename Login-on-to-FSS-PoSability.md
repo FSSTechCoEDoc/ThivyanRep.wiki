@@ -6,3 +6,30 @@ The Pre-Login page appears.
 
 2. Click Login to display the User Login screen.
 
+
+
+The following table lists the components and the descriptions:
+
+<table class="wikitable">
+<caption>Caption: Change Password </caption>
+<tr>
+<th>Components</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Header</td>
+<td>Displays the following: <li> Current date</li> <li> Click to open the Home page.</li> </td>
+</tr>
+<tr>
+<td>Menu bar</td>
+<td>Displays the menu buttons</td>
+</tr>
+<tr>
+<td>Body page</td>
+<td>Displays the screen that is related to the option that user selected in the menu bar.</td>
+</tr>
+<tr>
+<td>Footer</td>
+<td>Displays the copyright information and FSS logo.</td>
+</tr>
+</table>
