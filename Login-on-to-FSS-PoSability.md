@@ -11,7 +11,7 @@ The Pre-Login page appears.
 The following table lists the components and the descriptions:
 
 <table class="wikitable">
-<caption>Caption: Change Password </caption>
+<caption>Table 1: <b>Change Password</b></caption>
 <tr>
 <th>Components</th>
 <th>Description</th>
