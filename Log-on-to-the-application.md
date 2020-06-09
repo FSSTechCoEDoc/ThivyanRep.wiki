@@ -17,14 +17,6 @@
 <legend><b>Note:</b></legend>
 <p>If you are unable to log on, click Forgot Password to reset your password. For more information, see Reset your forgotten password.</p>  
 </fieldset>
-
-<input type="hidden" name="hiddenfield" value="whatever">
-
-
-
-
-
-
-
+     
 </body>
 </html>
