@@ -15,7 +15,7 @@
 
 <fieldset>
 <legend><b>Note:</b></legend>
-<p>If you are unable to log on, click Forgot Password to reset your password. For more information, see Reset your forgotten password.</p>  
+<p>If you are unable to log on, click Forgot Password to reset your password. For more information, see <b>Reset Your Forgotten Password</b>.</p>  
 </fieldset>
      
 </body>
